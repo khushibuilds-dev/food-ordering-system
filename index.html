@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Ordering System</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="https://flaticon.com" alt="Restaurant Logo" class="logo" />
+        <h2>Your Restaurant Menu</h2>
+        <p class="slogan">Your Slogan</p>
+      </div>
+
+      <hr />
+
+      <div class="nav-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#" id="home-link" class="active">1. Home</a></li>
+          <li><a href="#" id="orders-link">2. Your Orders</a></li>
+          <li><a href="#">3. Wallet</a></li>
+          <li><a href="#">4. Profile</a></li>
+          <li><a href="#">5. Logout</a></li>
+        </ul>
+      </div>
+
+      <hr />
+
+      <div class="nav-section">
+        <h3>More About Us</h3>
+        <ul>
+          <li><a href="#">1. Our Blog</a></li>
+          <li><a href="#">2. Upcoming Dishes</a></li>
+          <li><a href="#">3. Our Story</a></li>
+          <li><a href="#">4. Social Media Links</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Top Navbar -->
+      <header class="topbar">
+        <div class="search-bar">
+          <input type="text" id="search-input" placeholder="Search Food Item" />
+        </div>
+        <div class="auth-buttons">
+          <button class="btn btn-red" id="order-now-btn">Order Now</button>
+          <button class="btn btn-red">Signup</button>
+          <button class="btn btn-red">Login</button>
+          <img src="https://flaticon.com" alt="Avatar" class="avatar" />
+        </div>
+      </header>
+
+      <!-- Hero Banner (Home Screen View) -->
+      <section class="hero-banner" id="hero-section">
+        <div class="hero-text">
+          <h1>Delicious Food Menu</h1>
+          <p>Freshly prepared meals delivered fast to your table.</p>
+          <button class="btn btn-red" id="view-menu-btn">Explore Full Menu</button>
+        </div>
+      </section>
+
+      <!-- Order Status Bar -->
+      <div id="status-banner" class="status-banner hidden"></div>
+
+      <!-- Menu Section -->
+      <section class="menu-section">
+        <div class="menu-header">
+          <h2>Menu</h2>
+          <button class="btn btn-outline" id="toggle-view-btn">Show Full Menu Screen</button>
+        </div>
+        <div class="menu-grid" id="menu-grid">
+          <!-- Food cards injected via JS -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
