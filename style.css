@@ -1,0 +1,268 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #0c0e10;
+  color: #ffffff;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background-color: #0c0e10;
+  border-right: 1px solid #1f2428;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.brand {
+  text-align: center;
+}
+
+.brand .logo {
+  width: 90px;
+  height: 90px;
+  margin-bottom: 10px;
+}
+
+.brand h2 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.brand .slogan {
+  font-size: 13px;
+  color: #ff2424;
+  margin-top: 4px;
+}
+
+.sidebar hr {
+  border: none;
+  border-top: 1px solid #1f2428;
+}
+
+.nav-section h3 {
+  font-size: 15px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.nav-section ul {
+  list-style: none;
+}
+
+.nav-section ul li {
+  margin-bottom: 10px;
+}
+
+.nav-section ul li a {
+  text-decoration: none;
+  color: #d1d5db;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.nav-section ul li a:hover,
+.nav-section ul li a.active {
+  color: #ff2424;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  background-color: #111315;
+  padding: 20px 28px;
+}
+
+/* Topbar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.search-bar {
+  flex: 1;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  background-color: #272a30;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+}
+
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn {
+  padding: 9px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-red {
+  background-color: #ff2424;
+  color: #fff;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 1px solid #ff2424;
+  color: #ff2424;
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+}
+
+/* Hero Banner */
+.hero-banner {
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.35)),
+    url('https://unsplash.com') center/cover;
+  border-radius: 14px;
+  padding: 48px 36px;
+  margin-bottom: 28px;
+}
+
+.hero-banner.hidden {
+  display: none;
+}
+
+.hero-text h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.hero-text p {
+  color: #d1d5db;
+  margin-bottom: 18px;
+}
+
+/* Status Banner */
+.status-banner {
+  background-color: #1c2128;
+  border-left: 4px solid #ff2424;
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.status-banner.hidden {
+  display: none;
+}
+
+/* Menu Grid */
+.menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.food-card {
+  background-color: #191d20;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s;
+}
+
+.food-card:hover {
+  transform: translateY(-4px);
+}
+
+.food-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-info h4 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.card-info p {
+  font-size: 14px;
+  color: #d1d5db;
+  margin-top: 2px;
+}
+
+.add-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  border: none;
+  background-color: #363a43;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add-btn:hover {
+  background-color: #ff2424;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+  }
+  .topbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
